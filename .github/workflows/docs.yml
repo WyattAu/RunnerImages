@@ -8,6 +8,6 @@ permissions:
   contents: read
 jobs:
   docs:
-    uses: WyattAu/spec-standards/.github/workflows/docs.yml@main
+    uses: WyattAu/spec-standards/.github/workflows/docs.yml@3fe7ecec068060437e809f7c38e433a94403e745
     with:
       tier: k
